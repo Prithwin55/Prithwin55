@@ -1,4 +1,4 @@
-# 👋 Hi, I'm an AI Engineer
+# 👋 Hi, I'm Prithwin Ratnan
 
 🎙️ AI Engineer | Speech Recognition (ASR) | Real-Time AI Agents | MCP  
 
